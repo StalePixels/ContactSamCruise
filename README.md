@@ -6,6 +6,16 @@ A mod for the ZX Spectrum Next of the 1986 Spectrum game Contact Sam Cruise, by 
 
 Sam is a private detective with fifty bucks and a telephone. A lady called Lana needs help. There is a body in the hotel, a fat man in number 15, and somebody has a very valuable budgie.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Contact Sam Cruise Enhancer](https://spun.nextbestnetwork.com/catalogue/3cramu). On a Next with SPUN:
+
+```
+.spun get 3cramu
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/3cramu/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/contact_sam_cruise](https://www.stalepixels.com/dev/spooge/contact_sam_cruise/).
+
 ## Start it
 
 You need a ZX Spectrum Next with 2 MB.
