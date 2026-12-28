@@ -1,0 +1,16 @@
+{
+ "regions": [
+  {"name": "tape", "page": 54, "first": "0x0000",
+   "pieces": [{"file": 1, "offset": 512, "length": 132}, {"file": 1, "offset": 761, "length": 49463}]}
+ ],
+ "groups": [
+  {"name": "tape", "region": "tape", "page": 61, "pages": 0, "pictures": []}
+ ],
+ "sets": [
+  {"name": "town", "first": 0, "count": 256},
+  {"name": "sprites", "first": 0, "count": 256},
+  {"name": "panel", "first": 0, "count": 256}
+ ],
+ "pictures": [],
+ "data": []
+}
